@@ -4,6 +4,19 @@ description: Walk through a plan or answer one topic at a time, keeping the full
 disable-model-invocation: true
 ---
 
+## Resume
+
+When called during a walkthrough, keep its main queue. Prepare and discuss
+the items the current topic produced as its subtopics (B1, B2), then take up
+the next main topic. If it produced none, continue the current topic. Start
+a new queue only when the reader asks to walk through a different document
+or subject, and say what the old one left uncovered.
+
+After compaction, rebuild the queue from the original, the last map and any
+discussion still available. If these leave it unclear whether the current
+topic produced items, what those items were, or which topics were covered,
+ask the reader before continuing.
+
 ## Prepare
 
 Read the full proposal and comments, or work through the whole question.
@@ -16,8 +29,10 @@ point still to cover, including alternatives, evidence, assumptions and risks.
 
 ## Discuss
 
-1. Start where the reader asked, or with the first choice other topics depend
-   on. Give a one-line map of what remains.
+1. Start a new queue where the reader asked, or with the first choice other
+   topics depend on. Give a one-line map that names every remaining topic.
+   When a topic produces items, add them to the map as subtopics in the same
+   turn, and keep the main topics after them.
 2. Lead with the answer and what could change it. Bring forward any tradeoff,
    uncertainty or consequence the reader would need before commenting.
    Explain which later choices this would rule out.
@@ -39,6 +54,7 @@ point still to cover, including alternatives, evidence, assumptions and risks.
 
 ## Finish
 
-After the last topic, check every topic and comment against the original.
+Once every main topic and its subtopics are covered, check every topic and
+comment against the original.
 Discuss each omission as its own topic. Then recap decisions, deliberately
 deferred items and open questions separately.
